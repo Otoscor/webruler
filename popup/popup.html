@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebRuler</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>WEB RULER</h1>
+      <label class="toggle-checkbox">
+        <input type="checkbox" id="enableToggle">
+        <span class="toggle-track">
+          <span class="toggle-thumb"></span>
+        </span>
+      </label>
+    </div>
+
+    <div class="mode-selector">
+      <div class="mode-card disabled" data-mode="distance">
+        <object type="image/svg+xml" data="images/distance-preview.svg" class="mode-preview-svg"></object>
+      </div>
+      <div class="mode-card disabled" data-mode="measure">
+        <object type="image/svg+xml" data="images/measure-preview.svg" class="mode-preview-svg"></object>
+      </div>
+    </div>
+
+    <div class="instructions hidden" id="instructionsSection">
+      <ul id="instructionsList">
+      </ul>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

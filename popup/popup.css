@@ -1,0 +1,187 @@
+/* WebRuler Popup Styles */
+@import url('https://fonts.cdnfonts.com/css/satoshi');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  width: 280px;
+  background: #F0F2F5;
+  color: #333;
+}
+
+.container {
+  padding: 16px;
+  background: #F0F2F5;
+  border-radius: 4px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.header h1 {
+  font-size: 14px;
+  font-weight: 900;
+  color: #333;
+  letter-spacing: 0.5px;
+}
+
+/* Toggle Checkbox Style */
+.toggle-checkbox {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 24px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.toggle-checkbox input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+
+.toggle-track {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 44px;
+  height: 24px;
+  background: #E0E0E0;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.toggle-thumb {
+  position: absolute;
+  left: 3px;
+  top: 3px;
+  width: 18px;
+  height: 18px;
+  background: #FFFFFF;
+  border-radius: 3px;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.toggle-checkbox input:checked + .toggle-track {
+  background: #333333;
+}
+
+.toggle-checkbox input:checked + .toggle-track .toggle-thumb {
+  transform: translateX(20px);
+}
+
+/* Mode Selector */
+.mode-selector {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.mode-card {
+  flex: 1;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.mode-card:hover:not(.disabled) {
+  opacity: 0.9;
+}
+
+.mode-preview-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  pointer-events: none;
+}
+
+/* OFF state - disabled buttons */
+.mode-card.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Inactive state (when other mode is active) */
+.mode-card:not(.active):not(.disabled) {
+  opacity: 0.5;
+}
+
+/* Active state */
+.mode-card.active {
+  opacity: 1;
+}
+
+/* Instructions */
+.instructions {
+  background: #FFFFFF;
+  border-radius: 4px;
+  padding: 4px 0;
+}
+
+.instructions.hidden {
+  display: none;
+}
+
+.instructions ul {
+  list-style: none;
+}
+
+.instructions li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-bottom: 1px solid #F5F5F5;
+}
+
+.instructions li:last-child {
+  border-bottom: none;
+}
+
+.instruction-text {
+  font-size: 12px;
+  color: #666;
+}
+
+.instruction-icons {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.key-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  background: #F8F8F8;
+  border: 1px solid #E8E8E8;
+  border-radius: 4px;
+  font-size: 9px;
+  font-weight: 600;
+  color: #888;
+}
+
+.key-icon svg {
+  width: 12px;
+  height: 12px;
+}

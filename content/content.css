@@ -1,0 +1,176 @@
+/* WebRuler Content Styles */
+
+/* Hover preview - dashed border */
+.webruler-hover {
+  outline: 2px dashed #4A90D9 !important;
+  outline-offset: -2px !important;
+  pointer-events: auto !important;
+}
+
+/* Selected element - solid border */
+.webruler-selected {
+  outline: 2px solid #4A90D9 !important;
+  outline-offset: -2px !important;
+}
+
+/* Measurement overlay container */
+.webruler-overlay {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  pointer-events: none !important;
+  z-index: 2147483647 !important;
+}
+
+/* Ruler mode: enable clicks on overlay */
+.webruler-overlay-ruler-mode {
+  pointer-events: auto !important;
+}
+
+/* Measurement line */
+.webruler-line {
+  position: absolute !important;
+  background-color: #E53E3E !important;
+  pointer-events: none !important;
+}
+
+/* Horizontal measurement line */
+.webruler-line-horizontal {
+  height: 1px !important;
+}
+
+/* Vertical measurement line */
+.webruler-line-vertical {
+  width: 1px !important;
+}
+
+/* Measurement end caps */
+.webruler-cap {
+  position: absolute !important;
+  background-color: #E53E3E !important;
+  pointer-events: none !important;
+}
+
+.webruler-cap-horizontal {
+  width: 1px !important;
+  height: 8px !important;
+}
+
+.webruler-cap-vertical {
+  width: 8px !important;
+  height: 1px !important;
+}
+
+/* Measurement label */
+.webruler-label {
+  position: absolute !important;
+  background-color: #E53E3E !important;
+  color: white !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  padding: 2px 6px !important;
+  border-radius: 3px !important;
+  pointer-events: none !important;
+  white-space: nowrap !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 2147483647 !important;
+}
+
+/* Element highlight box */
+.webruler-highlight {
+  position: absolute !important;
+  border: 1px solid rgba(74, 144, 217, 0.5) !important;
+  background-color: rgba(74, 144, 217, 0.1) !important;
+  pointer-events: none !important;
+}
+
+/* Dimension label on selected element */
+.webruler-dimension {
+  position: absolute !important;
+  background-color: #4A90D9 !important;
+  color: white !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  font-size: 10px !important;
+  font-weight: 500 !important;
+  padding: 1px 4px !important;
+  border-radius: 2px !important;
+  pointer-events: none !important;
+  white-space: nowrap !important;
+}
+
+/* Point Ruler - Anchor marker (crosshair) */
+.webruler-anchor {
+  position: absolute !important;
+  width: 12px !important;
+  height: 12px !important;
+  transform: translate(-50%, -50%) !important;
+  pointer-events: none !important;
+}
+
+.webruler-anchor::before,
+.webruler-anchor::after {
+  content: '' !important;
+  position: absolute !important;
+  background: #E53E3E !important;
+}
+
+/* Horizontal bar of crosshair */
+.webruler-anchor::before {
+  width: 12px !important;
+  height: 2px !important;
+  top: 5px !important;
+  left: 0 !important;
+}
+
+/* Vertical bar of crosshair */
+.webruler-anchor::after {
+  width: 2px !important;
+  height: 12px !important;
+  top: 0 !important;
+  left: 5px !important;
+}
+
+/* Point Ruler - Corner indicator */
+.webruler-corner {
+  position: absolute !important;
+  width: 6px !important;
+  height: 6px !important;
+  background: #E53E3E !important;
+  border-radius: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  pointer-events: none !important;
+}
+
+/* Point Ruler - Mouse cursor indicator */
+.webruler-cursor {
+  position: absolute !important;
+  width: 8px !important;
+  height: 8px !important;
+  background: #E53E3E !important;
+  border: 2px solid white !important;
+  border-radius: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  pointer-events: none !important;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Selected measurement styles (blue color) */
+.webruler-line-selected {
+  background-color: #4A90D9 !important;
+}
+
+.webruler-label-selected {
+  background-color: #4A90D9 !important;
+}
+
+.webruler-anchor-selected::before,
+.webruler-anchor-selected::after {
+  background: #4A90D9 !important;
+}
+
+.webruler-corner-selected {
+  background: #4A90D9 !important;
+}
